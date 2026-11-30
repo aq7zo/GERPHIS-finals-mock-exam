@@ -6241,6 +6241,8 @@ DjsGPgdQFCM1Py9ZBGsEAjBRCV4bMQYLHw4HP0RVDiExOC5XDiQSCTBRBlgXIB0EHgIMcRRcDTogIiVX
   function $(sel, root) { return (root || doc).querySelector(sel); }
   function $$(sel, root) { return Array.prototype.slice.call((root || doc).querySelectorAll(sel)); }
   var ESC = { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' };
+  // Display name for a source file: drop a leading lecture number like "1- " or "2 - ".
+  function fileTitle(f) { return String(f).replace(/^\d+\s*-\s*/, ''); }
   function esc(v) { return String(v == null ? '' : v).replace(/[&<>"']/g, function (c) { return ESC[c]; }); }
   function shuffle(arr) { var a = arr.slice(); for (var i = a.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)); var t = a[i]; a[i] = a[j]; a[j] = t; } return a; }
   function pct(n, d) { return d ? Math.round((n / d) * 100) : 0; }
@@ -6392,7 +6394,7 @@ DjsGPgdQFCM1Py9ZBGsEAjBRCV4bMQYLHw4HP0RVDiExOC5XDiQSCTBRBlgXIB0EHgIMcRRcDTogIiVX
   function citeButton(itemId, label, file) {
     var t = typeOf(file);
     return '<button type="button" class="citation" data-action="cite" data-item="' + esc(itemId) + '">' + icon('file-' + t, 'icon--sm') +
-      '<span class="citation__file">' + esc(file) + '</span><span class="citation__loc">' + esc(label) + '</span></button>';
+      '<span class="citation__file">' + esc(fileTitle(file)) + '</span><span class="citation__loc">' + esc(label) + '</span></button>';
   }
   function itemCitation(id) { var s = reveal(id).source; return citeButton(id, s.loc || (locWord(typeOf(s.file)) + ' ' + s.page), s.file); }
   /* Group many items' sources into "Lecture3.pdf pp. 10–14" buttons. */
@@ -7105,7 +7107,7 @@ DjsGPgdQFCM1Py9ZBGsEAjBRCV4bMQYLHw4HP0RVDiExOC5XDiQSCTBRBlgXIB0EHgIMcRRcDTogIiVX
     SOURCES.forEach(function (s) {
       var t = typeOf(s.file), cur = s.file === file;
       h += '<li><button type="button" class="file" data-action="src-file" data-file="' + esc(s.file) + '"' + (cur ? ' aria-current="true"' : '') + '><span class="file__icon" data-type="' + t + '">' + icon('file-' + t) + '</span>' +
-        '<span class="file__name">' + esc(s.file) + '</span><span class="file__count" title="Questions citing this file">' + (s.citations || 0) + ' Q</span></button>';
+        '<span class="file__name">' + esc(fileTitle(s.file)) + '</span><span class="file__count" title="Questions citing this file">' + (s.citations || 0) + ' Q</span></button>';
       if (cur && !locked && s.cited_pages && s.cited_pages.length) {
         h += '<ul class="file-pages" aria-label="Cited pages">' + s.cited_pages.map(function (pg) { return '<li><button type="button" class="filter" data-action="src-page" data-file="' + esc(s.file) + '" data-page="' + pg + '" aria-pressed="' + (pg === page) + '">' + locWord(t) + ' ' + pg + '</button></li>'; }).join('') + '</ul>';
       }
@@ -7113,7 +7115,7 @@ DjsGPgdQFCM1Py9ZBGsEAjBRCV4bMQYLHw4HP0RVDiExOC5XDiQSCTBRBlgXIB0EHgIMcRRcDTogIiVX
     });
     h += '</ul></aside><div class="split__main viewer" id="viewer">';
     var feeds = (src.topics || []).map(function (tid) { return TOPIC[tid] ? TOPIC[tid].name : tid; });
-    h += '<div class="viewer__head"><span class="file__icon" data-type="' + typeOf(file) + '">' + icon('file-' + typeOf(file), 'icon--lg') + '</span><div class="grow stack stack--xs"><h2 class="truncate">' + esc(file) + '</h2>' +
+    h += '<div class="viewer__head"><span class="file__icon" data-type="' + typeOf(file) + '">' + icon('file-' + typeOf(file), 'icon--lg') + '</span><div class="grow stack stack--xs"><h2 class="truncate">' + esc(fileTitle(file)) + '</h2>' +
       '<span class="small muted">' + (feeds.length ? 'Used by ' + esc(feeds.join(', ')) : '') + (src.pages ? (feeds.length ? ', ' : '') + src.pages + ' ' + (typeOf(file) === 'pptx' ? 'slides' : typeOf(file) === 'pdf' ? 'pages' : 'sections') : '') + '</span></div></div>';
     if (locked) {
       h += callout('warning', 'eye-off', 'Page text is hidden during a mock exam', 'Submit or discard your in-progress mock exam to read the sources. You can still see which files feed which topics.');
