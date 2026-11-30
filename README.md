@@ -20,14 +20,14 @@ The questions are based on the course slides, but the slides belong to the instr
 
 ```
 sources/
-├── 1- The Discipline of History.pdf
-├── 2 - 16th - 18th century.pdf
-├── 3- 19TH CENTURY PHILIPPINES.pdf
-├── 4 - PHILIPPINE REVOLUTION against Spain (Updated).pdf
-├── 5 - PHILIPPINE-AMERICAN WAR (NEW).pdf
-├── 6 - PHILIPPINES UNDER THE AMERICAN RULE (Updated).pdf
-├── 7 - Japanese Occupation, 1941-1945.pdf
-└── 8 - POST-WAR PERIOD.pdf
+├── The Discipline of History.pdf
+├── 16th - 18th century.pdf
+├── 19TH CENTURY PHILIPPINES.pdf
+├── PHILIPPINE REVOLUTION against Spain (Updated).pdf
+├── PHILIPPINE-AMERICAN WAR (NEW).pdf
+├── PHILIPPINES UNDER THE AMERICAN RULE (Updated).pdf
+├── Japanese Occupation, 1941-1945.pdf
+└── POST-WAR PERIOD.pdf
 ```
 
 Once they're in place, each question's citation link opens the exact slide page it came from. Without them, the exam still works, but the citation links won't open anything.
