@@ -16,21 +16,7 @@ Covers all eight lectures: The Discipline of History, the 16th to 18th century, 
 
 The questions are based on the course slides, but the slides belong to the instructor and aren't mine to redistribute, so the `sources/` folder in this repo is empty.
 
-**If you're also in Ms. Vivienne M.'s GERPHIS class**, download the slides from your course page and drop them into `sources/` with these exact filenames:
-
-```
-sources/
-├── The Discipline of History.pdf
-├── 16th - 18th century.pdf
-├── 19TH CENTURY PHILIPPINES.pdf
-├── PHILIPPINE REVOLUTION against Spain (Updated).pdf
-├── PHILIPPINE-AMERICAN WAR (NEW).pdf
-├── PHILIPPINES UNDER THE AMERICAN RULE (Updated).pdf
-├── Japanese Occupation, 1941-1945.pdf
-└── POST-WAR PERIOD.pdf
-```
-
-Once they're in place, each question's citation link opens the exact slide page it came from. Without them, the exam still works, but the citation links won't open anything.
+Each question's citation link still opens the text of the slide it came from, with the supporting passage highlighted, so you don't need the slides to review. **If you're also in Ms. Vivienne M.'s GERPHIS class**, the full decks are on your course page.
 
 Please don't open a PR that adds the slides.
 

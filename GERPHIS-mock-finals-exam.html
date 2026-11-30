@@ -7114,12 +7114,11 @@ DjsGPgdQFCM1Py9ZBGsEAjBRCV4bMQYLHw4HP0RVDiExOC5XDiQSCTBRBlgXIB0EHgIMcRRcDTogIiVX
     h += '</ul></aside><div class="split__main viewer" id="viewer">';
     var feeds = (src.topics || []).map(function (tid) { return TOPIC[tid] ? TOPIC[tid].name : tid; });
     h += '<div class="viewer__head"><span class="file__icon" data-type="' + typeOf(file) + '">' + icon('file-' + typeOf(file), 'icon--lg') + '</span><div class="grow stack stack--xs"><h2 class="truncate">' + esc(file) + '</h2>' +
-      '<span class="small muted">' + (feeds.length ? 'Used by ' + esc(feeds.join(', ')) : '') + (src.pages ? (feeds.length ? ', ' : '') + src.pages + ' ' + (typeOf(file) === 'pptx' ? 'slides' : typeOf(file) === 'pdf' ? 'pages' : 'sections') : '') + '</span></div>' +
-      '<a class="btn btn--sm" href="' + esc(sourceHref(file, page, p.excerpt)) + '" target="_blank" rel="noopener">' + icon('external', 'icon--sm') + esc(openLabel(file, page)) + '</a></div>';
+      '<span class="small muted">' + (feeds.length ? 'Used by ' + esc(feeds.join(', ')) : '') + (src.pages ? (feeds.length ? ', ' : '') + src.pages + ' ' + (typeOf(file) === 'pptx' ? 'slides' : typeOf(file) === 'pdf' ? 'pages' : 'sections') : '') + '</span></div></div>';
     if (locked) {
       h += callout('warning', 'eye-off', 'Page text is hidden during a mock exam', 'Submit or discard your in-progress mock exam to read the sources. You can still see which files feed which topics.');
     } else if (page == null || !pages()[file] || pages()[file][page] == null) {
-      h += '<div class="empty"><span class="empty__title">This page isn’t embedded</span><span>Only cited pages (and one page either side) are stored in the exam file. Open the original file to read it.</span></div>';
+      h += '<div class="empty"><span class="empty__title">This page isn’t embedded</span><span>Only cited pages (and one page either side) are stored in the exam file.</span></div>';
     } else {
       var ai = avail.indexOf(page);
       h += '<p class="eyebrow">' + locWord(typeOf(file)) + ' ' + page + '</p>';
