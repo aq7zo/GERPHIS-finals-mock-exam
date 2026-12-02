@@ -2,7 +2,7 @@
 
 Mock finals exam and practice quizzes for GERPHIS (Readings in Philippine History). Open `GERPHIS-mock-finals-exam.html` in any browser, or try it online at **https://aq7zo.github.io/GERPHIS-finals-mock-exam/**.
 
-Covers all eight lectures: The Discipline of History, the 16th to 18th century, 19th century Philippines, the Philippine Revolution against Spain, the Philippine-American War, the Philippines under American rule and the Commonwealth, the Japanese Occupation, and the Post-War Period (1946-1965).
+Covers all nine lectures: The Discipline of History, pre-16th century Philippines and Austronesian origins, the 16th to 18th century, 19th century Philippines, the Philippine Revolution against Spain, the Philippine-American War, the Philippines under American rule and the Commonwealth, the Japanese Occupation, and the Post-War Period (1946-1965).
 
 ## Screenshots
 
