@@ -4,6 +4,10 @@ Mock finals exam and practice quizzes for GERPHIS (Readings in Philippine Histor
 
 Covers all nine lectures: The Discipline of History, pre-16th century Philippines and Austronesian origins, the 16th to 18th century, 19th century Philippines, the Philippine Revolution against Spain, the Philippine-American War, the Philippines under American rule and the Commonwealth, the Japanese Occupation, and the Post-War Period (1946-1965).
 
+## Keyword sheet
+
+[`GERPHIS-finals-keywords.docx`](GERPHIS-finals-keywords.docx) is a two-column Word reviewer of the key terms to memorize before the exam. Each lecture has its key terms, people, a timeline and a "Don't Confuse" list of look-alike terms that make good wrong answers, and a master timeline of every dated event closes the sheet. Print it or skim it alongside the practice quizzes.
+
 ## Screenshots
 
 | Home | Question |
