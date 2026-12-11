@@ -1,3 +1,4 @@
 sources/*
 !sources/.gitkeep
 work/
+sources-compressed/
